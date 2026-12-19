@@ -88,6 +88,15 @@ body.panel-open #clockWrap{transform:translateY(-54px) scale(.84);opacity:.92}
 }
 #backHome:hover{color:var(--pink-deep);border-color:rgba(239,156,176,.55);background:rgba(255,255,255,.55)}
 #backHome svg{width:14px;height:14px}
+/* N5 学案入口（与主站互通） */
+#studyLink{
+  position:fixed;left:148px;top:18px;z-index:18;
+  display:inline-flex;align-items:center;gap:6px;padding:8px 14px;border-radius:999px;
+  font-size:12.5px;color:var(--dim);text-decoration:none;
+  border:1px solid transparent;transition:color .2s ease,border-color .2s ease,background .2s ease;
+}
+#studyLink:hover{color:var(--pink-deep);border-color:rgba(239,156,176,.55);background:rgba(255,255,255,.55)}
+#studyLink svg{width:14px;height:14px}
 
 /* ===== SECTION: dock 底部控制条 ===== */
 #dock{
@@ -257,6 +266,10 @@ body.pulsing #closeBtn{opacity:1;pointer-events:auto;animation:pop .4s cubic-bez
 <a id="backHome" href="index.html">
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M19 12H6M11 6l-6 6 6 6"/></svg>
   回到小窝
+</a>
+<a id="studyLink" href="n5-study/n5.html">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 5.5C7 4 10 4 12 5.5c2-1.5 5-1.5 8 0V18c-3-1.5-6-1.5-8 0-2-1.5-5-1.5-8 0z"/><path d="M12 5.5V18"/></svg>
+  N5 学案
 </a>
 
 <!-- ===== SECTION: panel ===== -->
